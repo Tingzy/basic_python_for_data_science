@@ -1,0 +1,4 @@
+Jupyter allows running section of codes in the notebook separately, and only rerun the code that you want to change.
+This is beneficial for machine learning lesson, because we might not need to re -run the model training code which take quite a lot of time every time.
+Each .ipynb is a notebook, in each notebook we can add cells. Codes in each cell can run independently.
+I use Visual Studio Code with Jupyter extension.
